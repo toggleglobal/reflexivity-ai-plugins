@@ -30,11 +30,12 @@ instead of listing constituents.
 
 | User need | Calls |
 | --- | --- |
-| What it does, what it is exposed to | `get_company_relationships`, optionally filtered with `relationship_types` (`theme`, `macro_theme`, `financial_theme`, `product`, `country`, `region`) |
+| What it does | `get_company_relationships` with no `relationship_types`: it returns business themes, and `type_counts` says how many edges of every other type exist |
+| What it is exposed to | `get_company_relationships` naming the types the user asked about in `relationship_types` (`macro_theme`, `financial_theme`, `product`, `country`, `region`); use `type_counts` from a first call to see which have any |
 | Competitors, peers, positioning | `get_company_competitors` |
 | Why is it related to X, show the evidence | `get_relationship_evidence` with the edge `ref`s, at most 10 per call |
 | What is new, catalysts, earnings | `search_insights` with `subjects` (default window: last 30 days), then `get_insights` for the refs worth reading, at most 5 per call |
-| Full briefing | All of the above, in that order |
+| Full briefing | All of the above, in that order; for relationships, one call with all six `relationship_types` |
 
 ## Compose the briefing
 
