@@ -24,7 +24,8 @@ Read `interpretations` before the results:
 
 ## Choose the scope
 
-- Whole market: no filter.
+- Whole market: no filter. The answer is the theme's 75 most exposed companies; when the theme has more, `source_status` says so. Say it is the top of the list, not all of it.
+- An index or a list ("AI companies in the DAX"): always pass it as the filter, never filter a whole-market answer yourself. With a filter the server reads the whole theme first, so members ranked below 75 are found.
 - The user's watchlist or a shared basket: call `list_saved_universes` (metadata only: type, id, name, count), pick the one the user named, and pass `saved_universe_type` and `saved_universe_id`. If the user names one that is not listed, say so instead of guessing.
 - Specific companies: `securities: [{ "query": "..." }, ...]`.
 

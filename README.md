@@ -75,7 +75,7 @@ The server exposes seven read-only tools:
 | Tool | Intent |
 | --- | --- |
 | `list_saved_universes` | Which watchlists and baskets can I reference? |
-| `get_company_relationships` | Theme, product, country and region exposures for companies |
+| `get_company_relationships` | What companies do (business themes by default), and on request their macro and financial exposures, products, countries and regions |
 | `get_company_competitors` | Competitive sets for companies |
 | `find_theme_companies` | Which companies map to this theme? |
 | `get_relationship_evidence` | Evidence and provenance for specific relationship edges |
