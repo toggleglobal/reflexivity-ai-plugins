@@ -57,6 +57,9 @@ repository in your Cursor team marketplace, then install Reflexivity from
 | `company` | Brief a company: exposures, competitors, evidence, recent insights |
 | `theme` | Find companies exposed to a theme, or screen a watchlist against it |
 | `insights` | Search and read catalyst, earnings and scenario insights |
+| `peers` | Compare a company with its competitors, optionally within one line of business |
+| `why-did-it-move` | Explain a move or an event from published catalyst and earnings insights |
+| `watchlist-brief` | Brief a watchlist or basket: shared themes, concentration, recent news |
 | `setup` | Connect, sign in and verify your access |
 | `doctor` | Check the connection without changing it |
 
